@@ -1,11 +1,11 @@
 # Hi, I'm Iruesiri Igho-Iggue 👋
 
-**Full-Stack Engineer & Technical Lead at [Univasa](https://www.univasa.com)** · Lagos, Nigeria · Open to remote & hybrid roles
+**Full-Stack Engineer & Technical Lead** · Lagos, Nigeria · Open to remote & hybrid roles
 
 I design, build and run production platforms end to end — database, API, frontend and deployment — across fintech, telecom, healthcare, education and community products.
 
 ### Platforms I've built and maintain
-- **Univasa Platform** — eSIM deployment, banking services, value-added services and automated BVN verification. I lead the engineering team. → [univasa.com](https://www.univasa.com)
+- **Univasa Platform** — eSIM deployment, banking services, value-added services and automated BVN verification. Technical lead. → [univasa.com](https://www.univasa.com)
 - **University of Lagos Smart ID** — biometric data-capture platform used to enrol 57,000+ students and staff.
 - **Unilag EDMS** — electronic document management; memo turnaround cut by 50%. → [edms.heckerbellaapps.com](https://edms.heckerbellaapps.com)
 - **HeckerCare** — hospital ERP covering EMR, billing and pharmacy. → [next.heckercare.com](https://next.heckercare.com)
